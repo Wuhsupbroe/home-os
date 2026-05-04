@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+websockets
+aiosqlite
+openai-whisper
+anthropic
+httpx
+apscheduler
+pydantic
